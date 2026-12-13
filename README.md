@@ -24,62 +24,49 @@ mindset: build → learn → refine → ship
 
 ## `> tech_arsenal`
 
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" /></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></a>
+  <a href="https://github.com/tapalabdhabaksi"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
+  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" /></a>
+</p>
+
+<p align="center"><sub>Click an icon for its home base · Expand a module to explore how I use it</sub></p>
+
 <details open>
-  <summary><b>01 / BUILD</b> <sub>Python · JavaScript</sub></summary>
+  <summary><b>⚡ Core builder stack</b> <sub>— click to collapse / expand</sub></summary>
   <br />
   <table>
     <tr>
-      <td width="28%" align="center" valign="middle">
-        <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /></a>
-        <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a>
+      <td width="50%" valign="top">
+        <h3>🐍 Python</h3>
+        <p>Using Python to strengthen problem-solving skills and build practical projects, automations, and intelligent workflows.</p>
+        <a href="https://github.com/tapalabdhabaksi/Python_projects">View Python projects →</a>
       </td>
-      <td width="72%" valign="middle">
-        <b>From logic to useful products.</b><br />
-        I use Python for practical projects and problem-solving, while JavaScript helps me create interactive web experiences.
-        <br /><br />
-        <a href="https://github.com/tapalabdhabaksi/Python_projects">→ Explore Python projects</a>
+      <td width="50%" valign="top">
+        <h3>⚡ JavaScript</h3>
+        <p>Exploring interactive web experiences and the building blocks of modern frontend development.</p>
+        <a href="https://developer.mozilla.org/docs/Web/JavaScript">Explore JavaScript →</a>
       </td>
     </tr>
   </table>
 </details>
 
 <details>
-  <summary><b>02 / CRAFT</b> <sub>HTML · CSS</sub></summary>
+  <summary><b>🎨 Web interface foundations</b> <sub>— HTML & CSS</sub></summary>
   <br />
-  <table>
-    <tr>
-      <td width="28%" align="center" valign="middle">
-        <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" /></a>
-        <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" /></a>
-      </td>
-      <td width="72%" valign="middle">
-        <b>Interfaces that feel clear and intentional.</b><br />
-        I’m building responsive, semantic foundations with HTML and CSS—so useful products are also comfortable to use.
-        <br /><br />
-        <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Structuring_content">→ Explore web foundations</a>
-      </td>
-    </tr>
-  </table>
+  <p>Crafting clear, responsive interfaces with semantic HTML and intentional CSS—because a useful product should also feel good to use.</p>
+  <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Structuring_content">HTML learning path →</a> · <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Styling_basics">CSS learning path →</a>
 </details>
 
 <details>
-  <summary><b>03 / SHIP</b> <sub>Git · GitHub · VS Code</sub></summary>
+  <summary><b>🛠️ Shipping workflow</b> <sub>— Git, GitHub & VS Code</sub></summary>
   <br />
-  <table>
-    <tr>
-      <td width="28%" align="center" valign="middle">
-        <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></a>
-        <a href="https://github.com/tapalabdhabaksi"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
-        <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" /></a>
-      </td>
-      <td width="72%" valign="middle">
-        <b>Turning experiments into work I can share.</b><br />
-        Git, GitHub, and VS Code keep my workflow organized, iterative, and ready to improve in public.
-        <br /><br />
-        <a href="https://github.com/tapalabdhabaksi?tab=repositories">→ Browse repositories</a>
-      </td>
-    </tr>
-  </table>
+  <p>Using version control, clean repositories, and a focused editor workflow to turn experiments into work I can improve and share.</p>
+  <a href="https://github.com/tapalabdhabaksi?tab=repositories">Browse my repositories →</a>
 </details>
 
 ## `> featured_builds`
