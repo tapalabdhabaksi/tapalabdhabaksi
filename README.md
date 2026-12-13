@@ -65,13 +65,21 @@ mindset: build → learn → refine → ship
 ## `> build_signals`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tapalabdhabaksi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=8B5CF6&text_color=C9D1D9&ring_color=00E5FF" alt="Tapalabdha's GitHub statistics" />
-  <img height="165" src="https://streak-stats.demolab.com?user=tapalabdhabaksi&hide_border=true&background=0D1117&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E&stroke=0D1117" alt="Tapalabdha's GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tapalabdhabaksi&show_icons=true&hide_border=true&border_radius=10&bg_color=0D1117&title_color=00E5FF&icon_color=8B5CF6&text_color=F8FAFC&ring_color=00E5FF" alt="Tapalabdha's GitHub statistics" />
+  <img height="165" src="https://streak-stats.demolab.com?user=tapalabdhabaksi&hide_border=true&border_radius=10&background=0D1117&ring=00E5FF&fire=8B5CF6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=00E5FF&sideLabels=CBD5E1&dates=94A3B8&stroke=263044" alt="Tapalabdha's GitHub streak" />
 </p>
 
+### `live_contribution_stream`
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tapalabdhabaksi&bg_color=0D1117&color=C9D1D9&line=00E5FF&point=8B5CF6&area=true&area_color=00E5FF&hide_border=true" alt="Tapalabdha's contribution activity" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tapalabdhabaksi/tapalabdhabaksi/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tapalabdhabaksi/tapalabdhabaksi/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated contribution activity" src="https://raw.githubusercontent.com/tapalabdhabaksi/tapalabdhabaksi/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </p>
+
+<p align="center"><sub>Updated automatically from my public GitHub contribution activity.</sub></p>
 
 ## `> connect`
 
