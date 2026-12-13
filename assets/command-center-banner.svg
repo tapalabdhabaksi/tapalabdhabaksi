@@ -1,0 +1,45 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">Tapalabdha Baksi — AI-Powered Full-Stack Developer</title>
+  <desc id="description">A dark developer command-center banner with cyan and violet accents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D17"/>
+      <stop offset="0.52" stop-color="#11152B"/>
+      <stop offset="1" stop-color="#160D28"/>
+    </linearGradient>
+    <linearGradient id="line" x1="68" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="0.22" stop-color="#00E5FF"/>
+      <stop offset="0.72" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" stroke="#8BA4C7" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <circle cx="1016" cy="92" r="136" fill="#7C3AED" fill-opacity=".12"/>
+  <circle cx="112" cy="302" r="142" fill="#00E5FF" fill-opacity=".08"/>
+  <path d="M68 74H1132" stroke="url(#line)" stroke-width="2"/>
+  <path d="M68 286H1132" stroke="url(#line)" stroke-width="2"/>
+  <g fill="#00E5FF" filter="url(#glow)">
+    <circle cx="68" cy="74" r="4"/><circle cx="1132" cy="286" r="4"/>
+  </g>
+  <text x="70" y="116" fill="#9AB2D6" font-family="Consolas, Monaco, monospace" font-size="16" letter-spacing="2">// DEVELOPER COMMAND CENTER</text>
+  <text x="68" y="183" fill="#F6F8FF" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="1">TAPALABDHA BAKSI</text>
+  <text x="70" y="221" fill="#00E5FF" font-family="Consolas, Monaco, monospace" font-size="20" letter-spacing="1">AI-POWERED FULL-STACK DEVELOPER</text>
+  <text x="70" y="261" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="18">Building practical products at the intersection of code and AI.</text>
+  <g transform="translate(937 126)">
+    <rect width="192" height="84" rx="12" fill="#0A1020" stroke="#60769D" stroke-opacity=".55"/>
+    <circle cx="22" cy="22" r="5" fill="#00E5FF"/>
+    <text x="38" y="27" fill="#AFC5E8" font-family="Consolas, Monaco, monospace" font-size="13">SYSTEM ONLINE</text>
+    <path d="M20 48H94" stroke="#00E5FF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M20 64H156" stroke="#8B5CF6" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="168" cy="64" r="4" fill="#8B5CF6"/>
+  </g>
+</svg>
