@@ -24,22 +24,50 @@ mindset: build → learn → refine → ship
 
 ## `> tech_arsenal`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode&theme=dark" alt="Python, JavaScript, HTML, CSS, Git, GitHub, and VS Code" />
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" /></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></a>
+  <a href="https://github.com/tapalabdhabaksi"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
+  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" /></a>
 </p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🐍 Python & problem-solving</h3>
-      <p>Building hands-on projects, automations, and foundations for smarter applications.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Web & AI-powered workflows</h3>
-      <p>Exploring modern web experiences and AI tools that help turn useful ideas into products.</p>
-    </td>
-  </tr>
-</table>
+<p align="center"><sub>Click an icon for its home base · Expand a module to explore how I use it</sub></p>
+
+<details open>
+  <summary><b>⚡ Core builder stack</b> <sub>— click to collapse / expand</sub></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>🐍 Python</h3>
+        <p>Using Python to strengthen problem-solving skills and build practical projects, automations, and intelligent workflows.</p>
+        <a href="https://github.com/tapalabdhabaksi/Python_projects">View Python projects →</a>
+      </td>
+      <td width="50%" valign="top">
+        <h3>⚡ JavaScript</h3>
+        <p>Exploring interactive web experiences and the building blocks of modern frontend development.</p>
+        <a href="https://developer.mozilla.org/docs/Web/JavaScript">Explore JavaScript →</a>
+      </td>
+    </tr>
+  </table>
+</details>
+
+<details>
+  <summary><b>🎨 Web interface foundations</b> <sub>— HTML & CSS</sub></summary>
+  <br />
+  <p>Crafting clear, responsive interfaces with semantic HTML and intentional CSS—because a useful product should also feel good to use.</p>
+  <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Structuring_content">HTML learning path →</a> · <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Styling_basics">CSS learning path →</a>
+</details>
+
+<details>
+  <summary><b>🛠️ Shipping workflow</b> <sub>— Git, GitHub & VS Code</sub></summary>
+  <br />
+  <p>Using version control, clean repositories, and a focused editor workflow to turn experiments into work I can improve and share.</p>
+  <a href="https://github.com/tapalabdhabaksi?tab=repositories">Browse my repositories →</a>
+</details>
 
 ## `> featured_builds`
 
