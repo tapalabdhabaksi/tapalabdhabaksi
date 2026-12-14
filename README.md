@@ -3,15 +3,16 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=%3E+Turning+ideas+into+intelligent+web+experiences.;%3E+Learning+by+building%2C+shipping%2C+and+improving.;%3E+Python+%7C+Web+Development+%7C+AI+Integration" alt="Animated introduction" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FF8A00&center=true&vCenter=true&width=760&lines=%3E+Turning+ideas+into+intelligent+web+experiences.;%3E+Learning+by+building%2C+shipping%2C+and+improving.;%3E+Python+%7C+Web+Development+%7C+AI+Integration" alt="Animated introduction" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/tapalabdhabaksi"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=tapalabdhabaksi&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://github.com/tapalabdhabaksi"><img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=FF8A00" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/FOCUS-PYTHON%20%2B%20AI-FF8A00?style=for-the-badge&labelColor=0A0A0A" alt="Focus: Python and AI" />
+  <img src="https://komarev.com/ghpvc/?username=tapalabdhabaksi&style=for-the-badge&color=FF8A00&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
-## `> about_me`
+## `01 / about_me`
 
 I’m **Tapalabdha Baksi**, a BCA student and AI-powered full-stack developer from India. I enjoy turning ideas into practical, user-focused applications—especially where Python, web development, and AI can make an experience smarter or simpler.
 
@@ -22,7 +23,7 @@ open_to: learning, collaboration, and meaningful developer communities
 mindset: build → learn → refine → ship
 ```
 
-## `> tech_arsenal`
+## `02 / tech_arsenal`
 
 <p align="center">
   <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /></a>
@@ -69,7 +70,7 @@ mindset: build → learn → refine → ship
   <a href="https://github.com/tapalabdhabaksi?tab=repositories">Browse my repositories →</a>
 </details>
 
-## `> featured_builds`
+## `03 / featured_builds`
 
 <table>
   <tr>
@@ -90,11 +91,11 @@ mindset: build → learn → refine → ship
 
 > **Next objective:** ship an AI-powered full-stack application with a live demo, clear documentation, and an intuitive user experience.
 
-## `> build_signals`
+## `04 / build_signals`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tapalabdhabaksi&show_icons=true&hide_border=true&border_radius=10&bg_color=0D1117&title_color=00E5FF&icon_color=8B5CF6&text_color=F8FAFC&ring_color=00E5FF" alt="Tapalabdha's GitHub statistics" />
-  <img height="165" src="https://streak-stats.demolab.com?user=tapalabdhabaksi&hide_border=true&border_radius=10&background=0D1117&ring=00E5FF&fire=8B5CF6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=00E5FF&sideLabels=CBD5E1&dates=94A3B8&stroke=263044" alt="Tapalabdha's GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tapalabdhabaksi&show_icons=true&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=FF8A00&icon_color=FFB000&text_color=FFF7ED&ring_color=FF8A00" alt="Tapalabdha's GitHub statistics" />
+  <img height="165" src="https://streak-stats.demolab.com?user=tapalabdhabaksi&hide_border=true&border_radius=10&background=0A0A0A&ring=FF8A00&fire=FFB000&currStreakNum=FFF7ED&sideNums=FFF7ED&currStreakLabel=FF8A00&sideLabels=E7D5C3&dates=B8A28A&stroke=3D2A1A" alt="Tapalabdha's GitHub streak" />
 </p>
 
 ### `live_contribution_stream`
@@ -109,10 +110,10 @@ mindset: build → learn → refine → ship
 
 <p align="center"><sub>Updated automatically from my public GitHub contribution activity.</sub></p>
 
-## `> connect`
+## `05 / connect`
 
 <p>
-  <a href="https://github.com/tapalabdhabaksi"><img src="https://img.shields.io/badge/Follow%20my%20journey-00E5FF?style=for-the-badge&logo=github&logoColor=0D1117" alt="Follow Tapalabdha on GitHub" /></a>
+  <a href="https://github.com/tapalabdhabaksi"><img src="https://img.shields.io/badge/Follow%20my%20journey-FF8A00?style=for-the-badge&logo=github&logoColor=0A0A0A" alt="Follow Tapalabdha on GitHub" /></a>
 </p>
 
 <p align="center"><i>“The best way to learn is to build something worth improving.”</i></p>
