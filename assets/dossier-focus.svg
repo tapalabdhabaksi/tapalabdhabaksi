@@ -1,0 +1,69 @@
+<svg width="1200" height="156" viewBox="0 0 1200 156" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">What I'm Focused On — Python, Web and Practical AI</title>
+  <desc id="desc">Animated focus matrix combining Python fundamentals, modern web UI, and practical AI integrations into shipped apps.</desc>
+  <style>
+    @keyframes flowDash {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes glowPulse {
+      0%, 100% { stroke-opacity: 0.55; }
+      50% { stroke-opacity: 1; }
+    }
+    .flow { stroke-dasharray: 6 6; animation: flowDash 1.2s linear infinite; }
+    .target-frame { animation: glowPulse 2.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .target-frame { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="pillarBg" x1="0" y1="0" x2="270" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0907"/>
+      <stop offset="1" stop-color="#150E07"/>
+    </linearGradient>
+    <linearGradient id="outBg" x1="0" y1="0" x2="278" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#170E05"/>
+      <stop offset="1" stop-color="#251406"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pillar 1 -->
+  <g transform="translate(16 18)">
+    <rect width="268" height="120" rx="14" fill="url(#pillarBg)" stroke="#B77A35" stroke-opacity="0.45"/>
+    <text x="20" y="34" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="1">PILLAR 01</text>
+    <text x="20" y="64" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Python Fundamentals</text>
+    <text x="20" y="88" fill="#C9B49D" font-family="Arial, Helvetica, sans-serif" font-size="13">OOP, custom data structures,</text>
+    <text x="20" y="106" fill="#C9B49D" font-family="Arial, Helvetica, sans-serif" font-size="13">algorithms &amp; clean automation.</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(302 18)">
+    <rect width="268" height="120" rx="14" fill="url(#pillarBg)" stroke="#B77A35" stroke-opacity="0.45"/>
+    <text x="20" y="34" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="1">PILLAR 02</text>
+    <text x="20" y="64" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Modern Web UI</text>
+    <text x="20" y="88" fill="#C9B49D" font-family="Arial, Helvetica, sans-serif" font-size="13">Interactive JavaScript, semantic</text>
+    <text x="20" y="106" fill="#C9B49D" font-family="Arial, Helvetica, sans-serif" font-size="13">HTML &amp; responsive CSS craft.</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(588 18)">
+    <rect width="268" height="120" rx="14" fill="url(#pillarBg)" stroke="#B77A35" stroke-opacity="0.45"/>
+    <text x="20" y="34" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="1">PILLAR 03</text>
+    <text x="20" y="64" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Practical AI</text>
+    <text x="20" y="88" fill="#C9B49D" font-family="Arial, Helvetica, sans-serif" font-size="13">Integrating LLM workflows to</text>
+    <text x="20" y="106" fill="#C9B49D" font-family="Arial, Helvetica, sans-serif" font-size="13">make apps genuinely smarter.</text>
+  </g>
+
+  <!-- Convergence Arrow -->
+  <path class="flow" d="M858 78H902" stroke="#FF8A00" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M896 72L904 78L896 84" stroke="#FFB000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Output Goal Card -->
+  <g transform="translate(906 18)">
+    <rect class="target-frame" width="278" height="120" rx="14" fill="url(#outBg)" stroke="#FF8A00" stroke-width="1.5"/>
+    <text x="20" y="34" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="1.2">OUTPUT // GOAL</text>
+    <text x="20" y="64" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Shipped Products</text>
+    <text x="20" y="88" fill="#EBD8C3" font-family="Arial, Helvetica, sans-serif" font-size="13">Real-world full-stack apps with</text>
+    <text x="20" y="106" fill="#EBD8C3" font-family="Arial, Helvetica, sans-serif" font-size="13">live demos &amp; clear documentation.</text>
+  </g>
+</svg>

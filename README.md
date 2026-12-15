@@ -41,36 +41,39 @@
 <details>
   <summary><b>⚡ How I Build</b> <sub>— Build → Refine → Ship</sub></summary>
   <br />
-  <table>
-    <tr>
-      <td width="33%" valign="top">
-        <b>01 · Build First</b><br />
-        <sub>Every concept sticks better when turned into real, runnable code instead of staying in notes.</sub>
-      </td>
-      <td width="33%" valign="top">
-        <b>02 · Refine for Clarity</b><br />
-        <sub>Clean logic, readable structure, and interfaces that feel fast and effortless to use.</sub>
-      </td>
-      <td width="34%" valign="top">
-        <b>03 · Ship in Public</b><br />
-        <sub>Iterate openly on GitHub, document progress, and improve with every commit.</sub>
-      </td>
-    </tr>
-  </table>
+  <p align="center">
+    <img src="./assets/dossier-workflow.svg" alt="Build First, Refine for Clarity, Ship in Public" width="100%" />
+  </p>
+  <p align="center">
+    <a href="https://github.com/tapalabdhabaksi/Python_projects"><img src="https://img.shields.io/badge/Inspect_Live_Code-0A0A0A?style=for-the-badge&logo=python&logoColor=FF8A00" alt="Inspect Live Code" /></a>
+    <a href="#signals"><img src="https://img.shields.io/badge/See_Commit_Activity-FF8A00?style=for-the-badge&logo=github&logoColor=0A0A0A" alt="See Commit Activity" /></a>
+  </p>
 </details>
 
 <details>
   <summary><b>🎯 What I’m Focused On</b> <sub>— Python, Web & Practical AI</sub></summary>
   <br />
-  <p>Combining strong <b>Python fundamentals</b> with <b>modern web interfaces</b> and <b>AI integrations</b> to ship practical applications that solve everyday problems cleanly.</p>
-  <a href="#builds">Jump to featured builds →</a> · <a href="#roadmap">View active roadmap →</a>
+  <p align="center">
+    <img src="./assets/dossier-focus.svg" alt="Focus matrix: Python Fundamentals, Modern Web UI, Practical AI into Shipped Products" width="100%" />
+  </p>
+  <p align="center">
+    <a href="#builds"><img src="https://img.shields.io/badge/Featured_Builds-0A0A0A?style=for-the-badge&logo=github&logoColor=FF8A00" alt="Featured Builds" /></a>
+    <a href="#stack"><img src="https://img.shields.io/badge/Tech_Arsenal-0A0A0A?style=for-the-badge&logo=code&logoColor=FFB000" alt="Tech Arsenal" /></a>
+    <a href="#roadmap"><img src="https://img.shields.io/badge/Active_Roadmap-FF8A00?style=for-the-badge&logo=rocket&logoColor=0A0A0A" alt="Active Roadmap" /></a>
+  </p>
 </details>
 
 <details>
   <summary><b>🤝 Open to Collaborate</b> <sub>— Projects, Learning & Communities</sub></summary>
   <br />
-  <p>Always glad to connect with fellow builders on Python tools, full-stack web apps, and AI experiments.</p>
-  <a href="#connect">Connect on GitHub →</a>
+  <p align="center">
+    <img src="./assets/dossier-collab.svg" alt="Open to collaborate on Python tools, full-stack web apps, and AI experiments" width="100%" />
+  </p>
+  <p align="center">
+    <a href="https://github.com/tapalabdhabaksi"><img src="https://img.shields.io/badge/Follow_on_GitHub-FF8A00?style=for-the-badge&logo=github&logoColor=0A0A0A" alt="Follow on GitHub" /></a>
+    <a href="https://github.com/tapalabdhabaksi?tab=repositories"><img src="https://img.shields.io/badge/Browse_Repositories-0A0A0A?style=for-the-badge&logo=git&logoColor=FFB000" alt="Browse Repositories" /></a>
+    <a href="#connect"><img src="https://img.shields.io/badge/Jump_to_Connect-0A0A0A?style=for-the-badge&logoColor=FF8A00" alt="Jump to Connect" /></a>
+  </p>
 </details>
 
 ---

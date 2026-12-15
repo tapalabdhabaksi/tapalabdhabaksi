@@ -1,0 +1,55 @@
+<svg width="1200" height="140" viewBox="0 0 1200 140" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Open to Collaborate — Tapalabdha Baksi</title>
+  <desc id="desc">Animated collaboration card highlighting Python tools, full-stack web apps, and AI experiments.</desc>
+  <style>
+    @keyframes radar {
+      0% { transform: scale(1); opacity: 0.9; }
+      100% { transform: scale(4.2); opacity: 0; }
+    }
+    @keyframes corePulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .radar-1 { transform-box: fill-box; transform-origin: center; animation: radar 2.8s cubic-bezier(0.16, 1, 0.3, 1) 0s infinite; }
+    .radar-2 { transform-box: fill-box; transform-origin: center; animation: radar 2.8s cubic-bezier(0.16, 1, 0.3, 1) 1.4s infinite; }
+    .core { animation: corePulse 2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .radar-1, .radar-2, .core { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="collabBg" x1="0" y1="0" x2="1200" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A0806"/>
+      <stop offset="0.6" stop-color="#150F08"/>
+      <stop offset="1" stop-color="#1F1206"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="12" width="1168" height="116" rx="16" fill="url(#collabBg)" stroke="#B77A35" stroke-opacity="0.5"/>
+
+  <!-- Animated Collaboration Beacon -->
+  <g transform="translate(82 70)">
+    <circle class="radar-1" r="8" stroke="#FF8A00" stroke-width="1.6"/>
+    <circle class="radar-2" r="8" stroke="#FFB000" stroke-width="1.4"/>
+    <circle class="core" r="7" fill="#FF8A00"/>
+  </g>
+
+  <!-- Message -->
+  <text x="136" y="50" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="1.4">// COLLABORATION_SIGNAL : ACTIVE</text>
+  <text x="136" y="80" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">Always glad to build &amp; learn with fellow developers.</text>
+  <text x="136" y="104" fill="#C9B49D" font-family="Arial, Helvetica, sans-serif" font-size="13.5">Open to practical side projects, open-source teamwork, and tech communities.</text>
+
+  <!-- Topic Chips -->
+  <g transform="translate(744 50)">
+    <rect width="128" height="38" rx="10" fill="#181008" stroke="#FF8A00" stroke-opacity="0.6"/>
+    <text x="64" y="23" text-anchor="middle" fill="#FFF7ED" font-family="Consolas, Monaco, monospace" font-size="12">PYTHON TOOLS</text>
+  </g>
+  <g transform="translate(886 50)">
+    <rect width="136" height="38" rx="10" fill="#181008" stroke="#FFB000" stroke-opacity="0.6"/>
+    <text x="68" y="23" text-anchor="middle" fill="#FFF7ED" font-family="Consolas, Monaco, monospace" font-size="12">FULL-STACK WEB</text>
+  </g>
+  <g transform="translate(1036 50)">
+    <rect width="126" height="38" rx="10" fill="#181008" stroke="#FF8A00" stroke-opacity="0.6"/>
+    <text x="63" y="23" text-anchor="middle" fill="#FFF7ED" font-family="Consolas, Monaco, monospace" font-size="12">AI EXPERIMENTS</text>
+  </g>
+</svg>
