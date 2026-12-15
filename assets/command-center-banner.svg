@@ -1,6 +1,43 @@
 <svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
   <title id="title">Tapalabdha Baksi — AI-Powered Full-Stack Developer</title>
-  <desc id="description">A black developer command-center banner with orange and amber accents.</desc>
+  <desc id="description">An animated black developer command-center banner with orange and amber accents.</desc>
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.88); }
+    }
+    @keyframes signalA {
+      0%, 100% { stroke-dashoffset: 0; opacity: 0.95; }
+      50% { stroke-dashoffset: 18; opacity: 0.65; }
+    }
+    @keyframes signalB {
+      0%, 100% { stroke-dashoffset: 0; opacity: 0.95; }
+      50% { stroke-dashoffset: -24; opacity: 0.7; }
+    }
+    @keyframes scanGlow {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+    .status-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+    .bar-a {
+      stroke-dasharray: 84 16;
+      animation: signalA 3.2s ease-in-out infinite;
+    }
+    .bar-b {
+      stroke-dasharray: 140 20;
+      animation: signalB 4s ease-in-out infinite;
+    }
+    .rail-glow {
+      animation: scanGlow 3.6s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .status-dot, .bar-a, .bar-b, .rail-glow { animation: none; }
+    }
+  </style>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
       <stop stop-color="#070707"/>
@@ -25,8 +62,8 @@
   <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
   <circle cx="1016" cy="92" r="136" fill="#FF7A00" fill-opacity=".12"/>
   <circle cx="112" cy="302" r="142" fill="#FFB000" fill-opacity=".08"/>
-  <path d="M68 74H1132" stroke="url(#line)" stroke-width="2"/>
-  <path d="M68 286H1132" stroke="url(#line)" stroke-width="2"/>
+  <path class="rail-glow" d="M68 74H1132" stroke="url(#line)" stroke-width="2"/>
+  <path class="rail-glow" d="M68 286H1132" stroke="url(#line)" stroke-width="2"/>
   <g fill="#FF7A00" filter="url(#glow)">
     <circle cx="68" cy="74" r="4"/><circle cx="1132" cy="286" r="4"/>
   </g>
@@ -34,12 +71,13 @@
   <text x="68" y="183" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="1">TAPALABDHA BAKSI</text>
   <text x="70" y="221" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="20" letter-spacing="1">AI-POWERED FULL-STACK DEVELOPER</text>
   <text x="70" y="261" fill="#E7D5C3" font-family="Arial, Helvetica, sans-serif" font-size="18">Building practical products at the intersection of code and AI.</text>
-  <g transform="translate(937 126)">
-    <rect width="192" height="84" rx="12" fill="#120D08" stroke="#B77A35" stroke-opacity=".65"/>
-    <circle cx="22" cy="22" r="5" fill="#FF7A00"/>
-    <text x="38" y="27" fill="#F2C792" font-family="Consolas, Monaco, monospace" font-size="13">SYSTEM ONLINE</text>
-    <path d="M20 48H94" stroke="#FF7A00" stroke-width="3" stroke-linecap="round"/>
-    <path d="M20 64H156" stroke="#FFB000" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="168" cy="64" r="4" fill="#FFB000"/>
+  <g transform="translate(920 118)">
+    <rect width="210" height="100" rx="12" fill="#120D08" stroke="#B77A35" stroke-opacity=".65"/>
+    <circle class="status-dot" cx="22" cy="24" r="5" fill="#FF7A00"/>
+    <text x="38" y="29" fill="#F2C792" font-family="Consolas, Monaco, monospace" font-size="13">SYSTEM ONLINE</text>
+    <text x="20" y="49" fill="#B8A28A" font-family="Consolas, Monaco, monospace" font-size="11">STACK: PYTHON · WEB · AI</text>
+    <path class="bar-a" d="M20 67H116" stroke="#FF7A00" stroke-width="3" stroke-linecap="round"/>
+    <path class="bar-b" d="M20 83H172" stroke="#FFB000" stroke-width="3" stroke-linecap="round"/>
+    <circle class="status-dot" cx="186" cy="83" r="4" fill="#FFB000"/>
   </g>
 </svg>

@@ -1,55 +1,123 @@
+<a id="top"></a>
+
 <p align="center">
   <img src="./assets/command-center-banner.svg" alt="Tapalabdha Baksi — AI-Powered Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FF8A00&center=true&vCenter=true&width=760&lines=%3E+Turning+ideas+into+intelligent+web+experiences.;%3E+Learning+by+building%2C+shipping%2C+and+improving.;%3E+Python+%7C+Web+Development+%7C+AI+Integration" alt="Animated introduction" /></a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FF8A00&center=true&vCenter=true&width=760&lines=%3E+Turning+ideas+into+intelligent+web+experiences.;%3E+Learning+by+building%2C+shipping%2C+and+improving.;%3E+Python+%7C+Web+Development+%7C+AI+Integration" alt="Animated introduction" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="#about"><img src="https://img.shields.io/badge/01_ABOUT-0A0A0A?style=flat-square&logoColor=FF8A00" alt="Jump to About" /></a>
+  <a href="#stack"><img src="https://img.shields.io/badge/02_STACK-0A0A0A?style=flat-square&logoColor=FF8A00" alt="Jump to Tech Arsenal" /></a>
+  <a href="#builds"><img src="https://img.shields.io/badge/03_BUILDS-0A0A0A?style=flat-square&logoColor=FF8A00" alt="Jump to Featured Builds" /></a>
+  <a href="#signals"><img src="https://img.shields.io/badge/04_SIGNALS-0A0A0A?style=flat-square&logoColor=FF8A00" alt="Jump to Build Signals" /></a>
+  <a href="#roadmap"><img src="https://img.shields.io/badge/05_ROADMAP-0A0A0A?style=flat-square&logoColor=FF8A00" alt="Jump to Roadmap" /></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/06_CONNECT-FF8A00?style=flat-square&logoColor=0A0A0A" alt="Jump to Connect" /></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/tapalabdhabaksi"><img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=FF8A00" alt="GitHub" /></a>
   <img src="https://img.shields.io/badge/FOCUS-PYTHON%20%2B%20AI-FF8A00?style=for-the-badge&labelColor=0A0A0A" alt="Focus: Python and AI" />
+  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLAB-FFB000?style=for-the-badge&labelColor=0A0A0A" alt="Open to Collaboration" />
   <img src="https://komarev.com/ghpvc/?username=tapalabdhabaksi&style=for-the-badge&color=FF8A00&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
+---
+
+<a id="about"></a>
+
 ## `01 / about_me`
 
-I’m **Tapalabdha Baksi**, a BCA student and AI-powered full-stack developer from India. I enjoy turning ideas into practical, user-focused applications—especially where Python, web development, and AI can make an experience smarter or simpler.
+I’m **Tapalabdha Baksi**, a BCA student and aspiring AI-powered full-stack developer from India. I enjoy turning ideas into practical, user-focused applications—especially where **Python**, **web development**, and **AI** make an experience smarter or simpler.
 
 ```yaml
-currently_building: practical projects that solve real problems
+developer: Tapalabdha Baksi
+education: BCA (Bachelor of Computer Applications)
+currently_building: practical Python & web projects that solve real problems
 currently_exploring: AI integrations and full-stack architecture
 open_to: learning, collaboration, and meaningful developer communities
 mindset: build → learn → refine → ship
 ```
 
+<details>
+  <summary><b>🧭 Engineering principles & workflow</b> <sub>— click to expand</sub></summary>
+  <br />
+
+  - **Build first, polish continuously:** Every concept sticks better when turned into working code.
+  - **Clarity over complexity:** Clean structure, readable logic, and interfaces that feel effortless to use.
+  - **Learn in public:** Document progress, iterate through feedback, and ship improvements steadily.
+</details>
+
+---
+
+<a id="stack"></a>
+
 ## `02 / tech_arsenal`
 
 <p align="center">
-  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /></a>
-  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></a>
-  <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" /></a>
-  <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" /></a>
-  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></a>
-  <a href="https://github.com/tapalabdhabaksi"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
-  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" /></a>
+  <a href="https://www.python.org/">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python&theme=light" />
+      <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="48" />
+    </picture>
+  </a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js&theme=light" />
+      <img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" height="48" />
+    </picture>
+  </a>
+  <a href="https://developer.mozilla.org/docs/Web/HTML">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html&theme=light" />
+      <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" height="48" />
+    </picture>
+  </a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=css&theme=light" />
+      <img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" height="48" />
+    </picture>
+  </a>
+  <a href="https://git-scm.com/">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git&theme=light" />
+      <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" height="48" />
+    </picture>
+  </a>
+  <a href="https://github.com/tapalabdhabaksi">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light" />
+      <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" height="48" />
+    </picture>
+  </a>
+  <a href="https://code.visualstudio.com/">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light" />
+      <img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" height="48" />
+    </picture>
+  </a>
 </p>
 
-<p align="center"><sub>Click an icon for its home base · Expand a module to explore how I use it</sub></p>
+<p align="center"><sub>Click any icon to jump to its docs · Expand a module below to see how I use it</sub></p>
 
 <details open>
-  <summary><b>⚡ Core builder stack</b> <sub>— click to collapse / expand</sub></summary>
+  <summary><b>⚡ Core builder stack</b> <sub>— Python & JavaScript</sub></summary>
   <br />
   <table>
     <tr>
       <td width="50%" valign="top">
         <h3>🐍 Python</h3>
-        <p>Using Python to strengthen problem-solving skills and build practical projects, automations, and intelligent workflows.</p>
+        <p>Strengthening core CS fundamentals (OOP, recursion, data structures) and building practical utilities, automations, and AI-ready workflows.</p>
         <a href="https://github.com/tapalabdhabaksi/Python_projects">View Python projects →</a>
       </td>
       <td width="50%" valign="top">
         <h3>⚡ JavaScript</h3>
-        <p>Exploring interactive web experiences and the building blocks of modern frontend development.</p>
+        <p>Building interactive browser experiences and mastering the core primitives of modern frontend and full-stack web development.</p>
         <a href="https://developer.mozilla.org/docs/Web/JavaScript">Explore JavaScript →</a>
       </td>
     </tr>
@@ -60,15 +128,25 @@ mindset: build → learn → refine → ship
   <summary><b>🎨 Web interface foundations</b> <sub>— HTML & CSS</sub></summary>
   <br />
   <p>Crafting clear, responsive interfaces with semantic HTML and intentional CSS—because a useful product should also feel good to use.</p>
-  <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Structuring_content">HTML learning path →</a> · <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Styling_basics">CSS learning path →</a>
+  <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Structuring_content">HTML foundations →</a> · <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Styling_basics">CSS foundations →</a>
 </details>
 
 <details>
   <summary><b>🛠️ Shipping workflow</b> <sub>— Git, GitHub & VS Code</sub></summary>
   <br />
-  <p>Using version control, clean repositories, and a focused editor workflow to turn experiments into work I can improve and share.</p>
+  <p>Using clean version control, automated GitHub Actions workflows, and a focused editor setup to turn experiments into shareable software.</p>
   <a href="https://github.com/tapalabdhabaksi?tab=repositories">Browse my repositories →</a>
 </details>
+
+<details>
+  <summary><b>🤖 Currently exploring</b> <sub>— AI Integration & Full-Stack Architecture</sub></summary>
+  <br />
+  <p>Connecting Python backends, modern web UIs, and LLM APIs to ship end-to-end intelligent applications with real utility.</p>
+</details>
+
+---
+
+<a id="builds"></a>
 
 ## `03 / featured_builds`
 
@@ -76,27 +154,53 @@ mindset: build → learn → refine → ship
   <tr>
     <td width="50%" valign="top">
       <h3>🐍 Python Projects</h3>
-      <p>A growing collection of practical Python projects built through experimentation and consistent learning.</p>
-      <p><code>Python</code> <code>Problem Solving</code> <code>Learning by Building</code></p>
-      <a href="https://github.com/tapalabdhabaksi/Python_projects">Explore the repository →</a>
+      <p>A hands-on collection of 5 structured Python builds covering OOP design, custom data structures, and algorithmic recursion.</p>
+      <p><code>Python</code> <code>OOP</code> <code>Data Structures</code> <code>Algorithms</code></p>
+      <a href="https://github.com/tapalabdhabaksi/Python_projects">Explore repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 Developer Command Center</h3>
-      <p>The source for this evolving developer profile—designed to document my journey, projects, and next milestones.</p>
-      <p><code>GitHub Profile</code> <code>Personal Brand</code> <code>Open Source</code></p>
+      <p>This interactive GitHub profile—featuring a custom animated SVG hero banner, dark/light adaptive visuals, and automated daily contribution workflows.</p>
+      <p><code>GitHub Actions</code> <code>SVG</code> <code>Personal Brand</code></p>
       <a href="https://github.com/tapalabdhabaksi/tapalabdhabaksi">View source →</a>
     </td>
   </tr>
 </table>
 
+<details open>
+  <summary><b>📂 Interactive Project Explorer — Inside <code>Python_projects</code> (5 builds)</b> <sub>— click any build to inspect code</sub></summary>
+  <br />
+
+  | Build | Focus Area | Source |
+  | :--- | :--- | :--- |
+  | **Budget App** | Object-oriented ledger modeling & formatted spending chart | [Inspect code →](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20Budget%20App) |
+  | **Hash Table** | Custom hash map implementation & collision handling | [Inspect code →](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20Hash%20Table) |
+  | **Polygon Area Calculator** | Class inheritance, geometry math & visual shape rendering | [Inspect code →](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20Polygon%20Area%20Calculator) |
+  | **User Configuration Manager** | Structured key-value settings & dictionary CRUD operations | [Inspect code →](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20User%20Configuration%20Manage) |
+  | **Tower of Hanoi Algorithm** | Recursive problem decomposition & state transitions | [Inspect code →](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Implement%20the%20Tower%20of%20Hanoi%20Algorithm) |
+
+</details>
+
 > **Next objective:** ship an AI-powered full-stack application with a live demo, clear documentation, and an intuitive user experience.
+
+---
+
+<a id="signals"></a>
 
 ## `04 / build_signals`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tapalabdhabaksi&show_icons=true&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=FF8A00&icon_color=FFB000&text_color=FFF7ED&ring_color=FF8A00" alt="Tapalabdha's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tapalabdhabaksi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=FF8A00&icon_color=FFB000&text_color=FFF7ED&ring_color=FF8A00&cache_seconds=1800" alt="Tapalabdha's GitHub statistics" />
   <img height="165" src="https://streak-stats.demolab.com?user=tapalabdhabaksi&hide_border=true&border_radius=10&background=0A0A0A&ring=FF8A00&fire=FFB000&currStreakNum=FFF7ED&sideNums=FFF7ED&currStreakLabel=FF8A00&sideLabels=E7D5C3&dates=B8A28A&stroke=3D2A1A" alt="Tapalabdha's GitHub streak" />
 </p>
+
+<details>
+  <summary><b>📊 Detailed language breakdown</b> <sub>— click to expand</sub></summary>
+  <br />
+  <p align="center">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tapalabdhabaksi&layout=compact&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=FF8A00&text_color=FFF7ED&cache_seconds=1800" alt="Tapalabdha's top languages" />
+  </p>
+</details>
 
 ### `live_contribution_stream`
 
@@ -108,12 +212,36 @@ mindset: build → learn → refine → ship
   </picture>
 </p>
 
-<p align="center"><sub>Updated automatically from my public GitHub contribution activity.</sub></p>
+<p align="center"><sub>Updated automatically every day via GitHub Actions from my public contribution activity.</sub></p>
 
-## `05 / connect`
+---
 
-<p>
-  <a href="https://github.com/tapalabdhabaksi"><img src="https://img.shields.io/badge/Follow%20my%20journey-FF8A00?style=for-the-badge&logo=github&logoColor=0A0A0A" alt="Follow Tapalabdha on GitHub" /></a>
+<a id="roadmap"></a>
+
+## `05 / roadmap`
+
+<details open>
+  <summary><b>🚀 Active milestones</b> <sub>— click to toggle</sub></summary>
+  <br />
+
+  - [x] Build core Python projects covering OOP, data structures, and algorithms
+  - [x] Launch interactive GitHub Developer Command Center with automated workflows
+  - [ ] Build interactive JavaScript & responsive web UI projects
+  - [ ] Ship an AI-powered full-stack web application with a live deployment
+
+</details>
+
+---
+
+<a id="connect"></a>
+
+## `06 / connect`
+
+<p align="center">
+  <a href="https://github.com/tapalabdhabaksi"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-FF8A00?style=for-the-badge&logo=github&logoColor=0A0A0A" alt="Follow Tapalabdha on GitHub" /></a>
+  <a href="https://github.com/tapalabdhabaksi?tab=repositories"><img src="https://img.shields.io/badge/Explore%20Repos-0A0A0A?style=for-the-badge&logo=git&logoColor=FF8A00" alt="Explore Repositories" /></a>
+  <a href="https://github.com/tapalabdhabaksi/Python_projects"><img src="https://img.shields.io/badge/Star%20Python%20Projects-0A0A0A?style=for-the-badge&logo=python&logoColor=FFB000" alt="Star Python Projects" /></a>
+  <a href="#top"><img src="https://img.shields.io/badge/Back%20to%20Top-%E2%AC%86-1C1006?style=for-the-badge&logoColor=FFF7ED" alt="Back to Top" /></a>
 </p>
 
 <p align="center"><i>“The best way to learn is to build something worth improving.”</i></p>
