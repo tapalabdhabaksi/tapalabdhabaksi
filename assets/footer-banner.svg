@@ -1,0 +1,46 @@
+<svg width="1200" height="106" viewBox="0 0 1200 106" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Back to Top — Tapalabdha Baksi</title>
+  <desc id="desc">Animated Command Center footer with quote and clickable Back to Top button.</desc>
+  <style>
+    @keyframes floatUp {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes glowRail {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    .up { animation: floatUp 1.8s ease-in-out infinite; }
+    .rail { animation: glowRail 3.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .up, .rail { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080808"/>
+      <stop offset="0.5" stop-color="#130D07"/>
+      <stop offset="1" stop-color="#1B1006"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="60" y1="0" x2="1140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7A00" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#FF7A00"/>
+      <stop offset="0.75" stop-color="#FFB000"/>
+      <stop offset="1" stop-color="#FFB000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="104" rx="16" fill="url(#fBg)" stroke="#B77A35" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path class="rail" d="M60 22H1140" stroke="url(#fLine)" stroke-width="1.8"/>
+
+  <!-- Quote -->
+  <text x="42" y="61" fill="#FFF7ED" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic">“The best way to learn is to build something worth improving.”</text>
+  <text x="42" y="83" fill="#9E866E" font-family="Consolas, Monaco, monospace" font-size="11.5" letter-spacing="1">// TAPALABDHA BAKSI · DEVELOPER COMMAND CENTER</text>
+
+  <!-- Back to Top Pill -->
+  <g transform="translate(996 38)">
+    <rect width="166" height="38" rx="19" fill="#1C1106" stroke="#FF8A00" stroke-opacity="0.75" stroke-width="1.4"/>
+    <text x="68" y="23" text-anchor="middle" fill="#FFF7ED" font-family="Consolas, Monaco, monospace" font-size="12" font-weight="700" letter-spacing="0.8">BACK TO TOP</text>
+    <text class="up" x="138" y="24" text-anchor="middle" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="15" font-weight="700">↑</text>
+  </g>
+</svg>

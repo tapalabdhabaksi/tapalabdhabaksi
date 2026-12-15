@@ -229,10 +229,9 @@
 ## `05 / connect`
 
 <p align="center">
-  <a href="https://github.com/tapalabdhabaksi"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-FF8A00?style=for-the-badge&logo=github&logoColor=0A0A0A" alt="Follow Tapalabdha on GitHub" /></a>
-  <a href="https://github.com/tapalabdhabaksi?tab=repositories"><img src="https://img.shields.io/badge/Explore%20Repos-0A0A0A?style=for-the-badge&logo=git&logoColor=FF8A00" alt="Explore Repositories" /></a>
-  <a href="https://github.com/tapalabdhabaksi/Python_projects"><img src="https://img.shields.io/badge/Star%20Python%20Projects-0A0A0A?style=for-the-badge&logo=python&logoColor=FFB000" alt="Star Python Projects" /></a>
-  <a href="#top"><img src="https://img.shields.io/badge/Back%20to%20Top-%E2%AC%86-1C1006?style=for-the-badge&logoColor=FFF7ED" alt="Back to Top" /></a>
+  <a href="https://github.com/tapalabdhabaksi"><img src="./assets/connect-follow.svg" alt="Follow Tapalabdha on GitHub" width="32%" /></a>&nbsp;<a href="https://github.com/tapalabdhabaksi?tab=repositories"><img src="./assets/connect-repos.svg" alt="Explore Repositories" width="32%" /></a>&nbsp;<a href="https://github.com/tapalabdhabaksi/Python_projects"><img src="./assets/connect-star.svg" alt="Star Python Projects" width="32%" /></a>
 </p>
 
-<p align="center"><i>“The best way to learn is to build something worth improving.”</i></p>
+<p align="center">
+  <a href="#top"><img src="./assets/footer-banner.svg" alt="The best way to learn is to build something worth improving — Back to Top" width="100%" /></a>
+</p>
