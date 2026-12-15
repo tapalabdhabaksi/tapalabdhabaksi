@@ -190,7 +190,7 @@ mindset: build → learn → refine → ship
 ## `04 / build_signals`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tapalabdhabaksi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=FF8A00&icon_color=FFB000&text_color=FFF7ED&ring_color=FF8A00&cache_seconds=1800" alt="Tapalabdha's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tapalabdhabaksi&show_icons=true&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=FF8A00&icon_color=FFB000&text_color=FFF7ED&ring_color=FF8A00" alt="Tapalabdha's GitHub statistics" />
   <img height="165" src="https://streak-stats.demolab.com?user=tapalabdhabaksi&hide_border=true&border_radius=10&background=0A0A0A&ring=FF8A00&fire=FFB000&currStreakNum=FFF7ED&sideNums=FFF7ED&currStreakLabel=FF8A00&sideLabels=E7D5C3&dates=B8A28A&stroke=3D2A1A" alt="Tapalabdha's GitHub streak" />
 </p>
 
@@ -198,7 +198,7 @@ mindset: build → learn → refine → ship
   <summary><b>📊 Detailed language breakdown</b> <sub>— click to expand</sub></summary>
   <br />
   <p align="center">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tapalabdhabaksi&layout=compact&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=FF8A00&text_color=FFF7ED&cache_seconds=1800" alt="Tapalabdha's top languages" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tapalabdhabaksi&layout=compact&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=FF8A00&text_color=FFF7ED" alt="Tapalabdha's top languages" />
   </p>
 </details>
 
