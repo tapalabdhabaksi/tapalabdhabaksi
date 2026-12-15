@@ -83,89 +83,67 @@
 ## `02 / tech_arsenal`
 
 <p align="center">
-  <a href="https://www.python.org/">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python&theme=light" />
-      <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="48" />
-    </picture>
-  </a>
-  <a href="https://developer.mozilla.org/docs/Web/JavaScript">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js&theme=light" />
-      <img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" height="48" />
-    </picture>
-  </a>
-  <a href="https://developer.mozilla.org/docs/Web/HTML">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html&theme=light" />
-      <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" height="48" />
-    </picture>
-  </a>
-  <a href="https://developer.mozilla.org/docs/Web/CSS">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=css&theme=light" />
-      <img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" height="48" />
-    </picture>
-  </a>
-  <a href="https://git-scm.com/">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git&theme=light" />
-      <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" height="48" />
-    </picture>
-  </a>
-  <a href="https://github.com/tapalabdhabaksi">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light" />
-      <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" height="48" />
-    </picture>
-  </a>
-  <a href="https://code.visualstudio.com/">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light" />
-      <img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" height="48" />
-    </picture>
-  </a>
+  <img src="./assets/tech-arsenal-hud.svg" alt="Tech Arsenal HUD — Core Stack, Interface, Workflow, and AI Horizon" width="100%" />
 </p>
 
-<p align="center"><sub>Click any icon to jump to its docs · Expand a module below to see how I use it</sub></p>
+<p align="center">
+  <a href="https://www.python.org/"><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python&theme=light" /><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="48" /></picture></a>&nbsp;
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js&theme=light" /><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" height="48" /></picture></a>&nbsp;
+  <a href="https://developer.mozilla.org/docs/Web/HTML"><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html&theme=light" /><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" height="48" /></picture></a>&nbsp;
+  <a href="https://developer.mozilla.org/docs/Web/CSS"><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=css&theme=light" /><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" height="48" /></picture></a>&nbsp;
+  <a href="https://git-scm.com/"><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git&theme=light" /><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" height="48" /></picture></a>&nbsp;
+  <a href="https://github.com/tapalabdhabaksi"><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light" /><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" height="48" /></picture></a>&nbsp;
+  <a href="https://code.visualstudio.com/"><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light" /><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" height="48" /></picture></a>
+</p>
+
+<p align="center"><sub>Interactive launchpad · Click any icon for docs or expand a layer below to inspect my workflow</sub></p>
 
 <details open>
-  <summary><b>⚡ Core builder stack</b> <sub>— Python & JavaScript</sub></summary>
+  <summary><b>⚡ 01 · Core Builder Stack</b> <sub>— Python & JavaScript</sub></summary>
   <br />
   <table>
     <tr>
       <td width="50%" valign="top">
         <h3>🐍 Python</h3>
         <p>Strengthening core CS fundamentals (OOP, recursion, data structures) and building practical utilities, automations, and AI-ready workflows.</p>
-        <a href="https://github.com/tapalabdhabaksi/Python_projects">View Python projects →</a>
+        <a href="https://github.com/tapalabdhabaksi/Python_projects"><img src="https://img.shields.io/badge/View_Python_Projects-FF8A00?style=flat-square&logo=python&logoColor=0A0A0A" alt="View Python Projects" /></a>
       </td>
       <td width="50%" valign="top">
         <h3>⚡ JavaScript</h3>
         <p>Building interactive browser experiences and mastering the core primitives of modern frontend and full-stack web development.</p>
-        <a href="https://developer.mozilla.org/docs/Web/JavaScript">Explore JavaScript →</a>
+        <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/Explore_JS_Docs-0A0A0A?style=flat-square&logo=javascript&logoColor=FFB000" alt="Explore JavaScript" /></a>
       </td>
     </tr>
   </table>
 </details>
 
 <details>
-  <summary><b>🎨 Web interface foundations</b> <sub>— HTML & CSS</sub></summary>
+  <summary><b>🎨 02 · Web Interface Foundations</b> <sub>— HTML5 & CSS3</sub></summary>
   <br />
-  <p>Crafting clear, responsive interfaces with semantic HTML and intentional CSS—because a useful product should also feel good to use.</p>
-  <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Structuring_content">HTML foundations →</a> · <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Styling_basics">CSS foundations →</a>
+  <p>Crafting clear, responsive interfaces with semantic HTML and intentional CSS—because a useful product should also feel great to use.</p>
+  <p>
+    <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Structuring_content"><img src="https://img.shields.io/badge/HTML5_Foundations-0A0A0A?style=flat-square&logo=html5&logoColor=FF8A00" alt="HTML5 Foundations" /></a>
+    <a href="https://developer.mozilla.org/docs/Learn_web_development/Core/Styling_basics"><img src="https://img.shields.io/badge/CSS3_Craft-0A0A0A?style=flat-square&logo=css3&logoColor=FFB000" alt="CSS3 Craft" /></a>
+  </p>
 </details>
 
 <details>
-  <summary><b>🛠️ Shipping workflow</b> <sub>— Git, GitHub & VS Code</sub></summary>
+  <summary><b>🛠️ 03 · Shipping Workflow</b> <sub>— Git, GitHub & VS Code</sub></summary>
   <br />
   <p>Using clean version control, automated GitHub Actions workflows, and a focused editor setup to turn experiments into shareable software.</p>
-  <a href="https://github.com/tapalabdhabaksi?tab=repositories">Browse my repositories →</a>
+  <p>
+    <a href="https://github.com/tapalabdhabaksi?tab=repositories"><img src="https://img.shields.io/badge/Browse_Repositories-FF8A00?style=flat-square&logo=github&logoColor=0A0A0A" alt="Browse Repositories" /></a>
+    <a href="https://github.com/tapalabdhabaksi/tapalabdhabaksi/actions"><img src="https://img.shields.io/badge/View_GitHub_Actions-0A0A0A?style=flat-square&logo=githubactions&logoColor=FFB000" alt="View GitHub Actions" /></a>
+  </p>
 </details>
 
 <details>
-  <summary><b>🤖 Currently exploring</b> <sub>— AI Integration & Full-Stack Architecture</sub></summary>
+  <summary><b>🤖 04 · Next Horizon</b> <sub>— AI Integration & Full-Stack Architecture</sub></summary>
   <br />
   <p>Connecting Python backends, modern web UIs, and LLM APIs to ship end-to-end intelligent applications with real utility.</p>
+  <p>
+    <a href="#roadmap"><img src="https://img.shields.io/badge/Track_on_Roadmap-FF8A00?style=flat-square&logoColor=0A0A0A" alt="Track on Roadmap" /></a>
+  </p>
 </details>
 
 ---

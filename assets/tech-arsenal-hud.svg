@@ -1,0 +1,122 @@
+<svg width="1200" height="204" viewBox="0 0 1200 204" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Tech Arsenal HUD — Tapalabdha Baksi</title>
+  <desc id="desc">Animated 4-layer technology stack HUD covering Core Languages, Web Interface, Dev Workflow, and AI Full-Stack Horizon.</desc>
+  <style>
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+    @keyframes meterA {
+      0%, 100% { width: 194px; opacity: 0.92; }
+      50% { width: 208px; opacity: 1; }
+    }
+    @keyframes meterB {
+      0%, 100% { width: 176px; opacity: 0.9; }
+      50% { width: 192px; opacity: 1; }
+    }
+    @keyframes meterC {
+      0%, 100% { width: 202px; opacity: 0.92; }
+      50% { width: 214px; opacity: 1; }
+    }
+    @keyframes scanLoad {
+      0% { transform: translateX(0px); }
+      50% { transform: translateX(138px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes railFlow {
+      from { stroke-dashoffset: 32; }
+      to { stroke-dashoffset: 0; }
+    }
+    .dot-1 { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out 0s infinite; }
+    .dot-2 { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out 0.55s infinite; }
+    .dot-3 { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out 1.1s infinite; }
+    .dot-4 { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out 1.65s infinite; }
+    .m-a { animation: meterA 4.2s ease-in-out infinite; }
+    .m-b { animation: meterB 4.6s ease-in-out infinite; }
+    .m-c { animation: meterC 4.0s ease-in-out infinite; }
+    .m-scan { animation: scanLoad 3.2s ease-in-out infinite; }
+    .rail { stroke-dasharray: 8 8; animation: railFlow 1.6s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .dot-1, .dot-2, .dot-3, .dot-4, .m-a, .m-b, .m-c, .m-scan, .rail { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="hudBg" x1="0" y1="0" x2="1200" y2="204" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080808"/>
+      <stop offset="0.55" stop-color="#120D07"/>
+      <stop offset="1" stop-color="#1A0F06"/>
+    </linearGradient>
+    <linearGradient id="tileBg" x1="0" y1="0" x2="274" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F0B07"/>
+      <stop offset="1" stop-color="#191008"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7A00"/>
+      <stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#F0B36A" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="scanClip">
+      <rect x="20" y="102" width="234" height="7" rx="3.5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="1198" height="202" rx="18" fill="url(#hudBg)" stroke="#B77A35" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="202" rx="18" fill="url(#grid)"/>
+
+  <!-- Header Strip -->
+  <line x1="1" y1="42" x2="1199" y2="42" stroke="#B77A35" stroke-opacity="0.28"/>
+  <text x="26" y="26" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="13" letter-spacing="1.4">// TECH_ARSENAL_HUD</text>
+  <text x="1174" y="26" text-anchor="end" fill="#C8B094" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="0.8">7 TOOLS · 4 ACTIVE LAYERS</text>
+
+  <!-- Animated Backbone Rail Behind Cards -->
+  <line class="rail" x1="298" y1="122" x2="900" y2="122" stroke="#FF8A00" stroke-opacity="0.4" stroke-width="2"/>
+
+  <!-- Card 1: Core -->
+  <g transform="translate(24 58)">
+    <rect width="274" height="128" rx="12" fill="url(#tileBg)" stroke="#B77A35" stroke-opacity="0.48"/>
+    <circle class="dot-1" cx="22" cy="24" r="4" fill="#FF8A00"/>
+    <text x="35" y="28" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="11" letter-spacing="1">01 // CORE STACK</text>
+    <text x="20" y="60" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Python · JavaScript</text>
+    <text x="20" y="82" fill="#C2AC95" font-family="Arial, Helvetica, sans-serif" font-size="12.5">Problem solving, OOP &amp; web logic</text>
+    <rect x="20" y="102" width="234" height="7" rx="3.5" fill="#23180E"/>
+    <rect class="m-a" x="20" y="102" width="194" height="7" rx="3.5" fill="url(#barGrad)"/>
+  </g>
+
+  <!-- Card 2: Interface -->
+  <g transform="translate(316 58)">
+    <rect width="274" height="128" rx="12" fill="url(#tileBg)" stroke="#B77A35" stroke-opacity="0.48"/>
+    <circle class="dot-2" cx="22" cy="24" r="4" fill="#FFB000"/>
+    <text x="35" y="28" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="11" letter-spacing="1">02 // INTERFACE</text>
+    <text x="20" y="60" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">HTML5 · CSS3</text>
+    <text x="20" y="82" fill="#C2AC95" font-family="Arial, Helvetica, sans-serif" font-size="12.5">Semantic, responsive UI foundations</text>
+    <rect x="20" y="102" width="234" height="7" rx="3.5" fill="#23180E"/>
+    <rect class="m-b" x="20" y="102" width="176" height="7" rx="3.5" fill="url(#barGrad)"/>
+  </g>
+
+  <!-- Card 3: Workflow -->
+  <g transform="translate(608 58)">
+    <rect width="274" height="128" rx="12" fill="url(#tileBg)" stroke="#B77A35" stroke-opacity="0.48"/>
+    <circle class="dot-3" cx="22" cy="24" r="4" fill="#FF8A00"/>
+    <text x="35" y="28" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="11" letter-spacing="1">03 // WORKFLOW</text>
+    <text x="20" y="60" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Git · GitHub · VS Code</text>
+    <text x="20" y="82" fill="#C2AC95" font-family="Arial, Helvetica, sans-serif" font-size="12.5">Clean version control &amp; CI actions</text>
+    <rect x="20" y="102" width="234" height="7" rx="3.5" fill="#23180E"/>
+    <rect class="m-c" x="20" y="102" width="202" height="7" rx="3.5" fill="url(#barGrad)"/>
+  </g>
+
+  <!-- Card 4: Next Horizon -->
+  <g transform="translate(900 58)">
+    <rect width="274" height="128" rx="12" fill="url(#tileBg)" stroke="#FF8A00" stroke-opacity="0.65"/>
+    <circle class="dot-4" cx="22" cy="24" r="4" fill="#FFB000"/>
+    <text x="35" y="28" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="11" letter-spacing="1">04 // NEXT HORIZON</text>
+    <text x="20" y="60" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">AI · Full-Stack</text>
+    <text x="20" y="82" fill="#C2AC95" font-family="Arial, Helvetica, sans-serif" font-size="12.5">LLM integrations &amp; live web apps</text>
+    <rect x="20" y="102" width="234" height="7" rx="3.5" fill="#23180E"/>
+    <g clip-path="url(#scanClip)">
+      <rect class="m-scan" x="20" y="102" width="96" height="7" rx="3.5" fill="url(#barGrad)"/>
+    </g>
+  </g>
+</svg>
