@@ -32,24 +32,45 @@
 
 ## `01 / about_me`
 
-I’m **Tapalabdha Baksi**, a BCA student and aspiring AI-powered full-stack developer from India. I enjoy turning ideas into practical, user-focused applications—especially where **Python**, **web development**, and **AI** make an experience smarter or simpler.
+<p align="center">
+  <img src="./assets/about-console.svg" alt="Tapalabdha Baksi — Interactive Developer Console" width="100%" />
+</p>
 
-```yaml
-developer: Tapalabdha Baksi
-education: BCA (Bachelor of Computer Applications)
-currently_building: practical Python & web projects that solve real problems
-currently_exploring: AI integrations and full-stack architecture
-open_to: learning, collaboration, and meaningful developer communities
-mindset: build → learn → refine → ship
-```
+<p align="center"><sub>Click a dossier module below to explore how I build, think, and collaborate</sub></p>
 
 <details>
-  <summary><b>🧭 Engineering principles & workflow</b> <sub>— click to expand</sub></summary>
+  <summary><b>⚡ How I Build</b> <sub>— Build → Refine → Ship</sub></summary>
   <br />
+  <table>
+    <tr>
+      <td width="33%" valign="top">
+        <b>01 · Build First</b><br />
+        <sub>Every concept sticks better when turned into real, runnable code instead of staying in notes.</sub>
+      </td>
+      <td width="33%" valign="top">
+        <b>02 · Refine for Clarity</b><br />
+        <sub>Clean logic, readable structure, and interfaces that feel fast and effortless to use.</sub>
+      </td>
+      <td width="34%" valign="top">
+        <b>03 · Ship in Public</b><br />
+        <sub>Iterate openly on GitHub, document progress, and improve with every commit.</sub>
+      </td>
+    </tr>
+  </table>
+</details>
 
-  - **Build first, polish continuously:** Every concept sticks better when turned into working code.
-  - **Clarity over complexity:** Clean structure, readable logic, and interfaces that feel effortless to use.
-  - **Learn in public:** Document progress, iterate through feedback, and ship improvements steadily.
+<details>
+  <summary><b>🎯 What I’m Focused On</b> <sub>— Python, Web & Practical AI</sub></summary>
+  <br />
+  <p>Combining strong <b>Python fundamentals</b> with <b>modern web interfaces</b> and <b>AI integrations</b> to ship practical applications that solve everyday problems cleanly.</p>
+  <a href="#builds">Jump to featured builds →</a> · <a href="#roadmap">View active roadmap →</a>
+</details>
+
+<details>
+  <summary><b>🤝 Open to Collaborate</b> <sub>— Projects, Learning & Communities</sub></summary>
+  <br />
+  <p>Always glad to connect with fellow builders on Python tools, full-stack web apps, and AI experiments.</p>
+  <a href="#connect">Connect on GitHub →</a>
 </details>
 
 ---

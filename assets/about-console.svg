@@ -1,0 +1,196 @@
+<svg width="1200" height="330" viewBox="0 0 1200 330" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">About Tapalabdha Baksi — Interactive Developer Console</title>
+  <desc id="description">An animated dark-and-amber developer identity console showing Tapalabdha Baksi's profile, mindset, and active engineering focus.</desc>
+  <style>
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.12; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes barBreathA {
+      0%, 100% { width: 315px; opacity: 0.95; }
+      50% { width: 332px; opacity: 1; }
+    }
+    @keyframes barBreathB {
+      0%, 100% { width: 262px; opacity: 0.92; }
+      50% { width: 280px; opacity: 1; }
+    }
+    @keyframes barBreathC {
+      0%, 100% { width: 205px; opacity: 0.88; }
+      50% { width: 228px; opacity: 1; }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateX(-180px); opacity: 0; }
+      15% { opacity: 0.55; }
+      85% { opacity: 0.55; }
+      100% { transform: translateX(1240px); opacity: 0; }
+    }
+    .line-1 { animation: fadeSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both; }
+    .line-2 { animation: fadeSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both; }
+    .line-3 { animation: fadeSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.23s both; }
+    .line-4 { animation: fadeSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both; }
+    .line-5 { animation: fadeSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.41s both; }
+    .line-6 { animation: fadeSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.50s both; }
+    .cursor { animation: blink 1.1s steps(1, end) infinite; }
+    .status-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2.2s ease-in-out infinite;
+    }
+    .ring-outer {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: spinCW 20s linear infinite;
+    }
+    .ring-inner {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: spinCCW 13s linear infinite;
+    }
+    .bar-a { animation: barBreathA 4.2s ease-in-out infinite; }
+    .bar-b { animation: barBreathB 4.8s ease-in-out infinite; }
+    .bar-c { animation: barBreathC 5.4s ease-in-out infinite; }
+    .scan-beam { animation: scanSweep 7s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .line-1, .line-2, .line-3, .line-4, .line-5, .line-6,
+      .cursor, .status-dot, .ring-outer, .ring-inner,
+      .bar-a, .bar-b, .bar-c, .scan-beam { animation: none; opacity: 1; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080808"/>
+      <stop offset="0.55" stop-color="#120D08"/>
+      <stop offset="1" stop-color="#1A0F06"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="340" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7A00"/>
+      <stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8A00" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FF8A00" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FF8A00" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="microGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#F0B36A" stroke-opacity="0.055"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="1200" height="330" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base card & texture -->
+    <rect width="1200" height="330" rx="20" fill="url(#bg)"/>
+    <rect width="1200" height="330" rx="20" fill="url(#microGrid)"/>
+    <circle cx="1115" cy="96" r="115" fill="#FF7A00" fill-opacity="0.09"/>
+    <circle cx="90" cy="300" r="120" fill="#FFB000" fill-opacity="0.06"/>
+
+    <!-- Subtle animated scan sweep -->
+    <rect class="scan-beam" x="0" y="48" width="140" height="282" fill="url(#scanGrad)"/>
+
+    <!-- Top console header bar -->
+    <rect width="1200" height="48" fill="#0D0906" fill-opacity="0.88"/>
+    <line x1="0" y1="48" x2="1200" y2="48" stroke="#B77A35" stroke-opacity="0.32"/>
+    <circle cx="30" cy="24" r="5" fill="#FF7A00"/>
+    <circle cx="48" cy="24" r="5" fill="#FFB000"/>
+    <circle cx="66" cy="24" r="5" fill="#5A3E24"/>
+    <text x="90" y="28" fill="#C8B094" font-family="Consolas, Monaco, monospace" font-size="13" letter-spacing="0.5">tapalabdha@command-center ~ /01_about_me</text>
+
+    <!-- Status pill -->
+    <rect x="984" y="12" width="188" height="24" rx="12" fill="#181009" stroke="#B77A35" stroke-opacity="0.5"/>
+    <circle class="status-dot" cx="1001" cy="24" r="4" fill="#FF8A00"/>
+    <text x="1014" y="28" fill="#F2C792" font-family="Consolas, Monaco, monospace" font-size="11" letter-spacing="0.8">OPEN TO COLLAB · IN</text>
+
+    <!-- Left Panel: Developer Identity Terminal -->
+    <g class="line-1">
+      <text x="36" y="84" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="14" font-weight="700">$ whoami --profile</text>
+    </g>
+
+    <g class="line-2">
+      <text x="36" y="118" fill="#9E866E" font-family="Consolas, Monaco, monospace" font-size="14">developer</text>
+      <text x="148" y="118" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="14">:</text>
+      <text x="168" y="118" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Tapalabdha Baksi</text>
+    </g>
+
+    <g class="line-3">
+      <text x="36" y="150" fill="#9E866E" font-family="Consolas, Monaco, monospace" font-size="14">background</text>
+      <text x="148" y="150" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="14">:</text>
+      <text x="168" y="150" fill="#EBD8C3" font-family="Arial, Helvetica, sans-serif" font-size="15">BCA Student · Aspiring AI-Powered Full-Stack Dev</text>
+    </g>
+
+    <g class="line-4">
+      <text x="36" y="182" fill="#9E866E" font-family="Consolas, Monaco, monospace" font-size="14">building</text>
+      <text x="148" y="182" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="14">:</text>
+      <text x="168" y="182" fill="#EBD8C3" font-family="Arial, Helvetica, sans-serif" font-size="15">Practical Python utilities &amp; interactive web apps</text>
+    </g>
+
+    <g class="line-5">
+      <text x="36" y="214" fill="#9E866E" font-family="Consolas, Monaco, monospace" font-size="14">exploring</text>
+      <text x="148" y="214" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="14">:</text>
+      <text x="168" y="214" fill="#EBD8C3" font-family="Arial, Helvetica, sans-serif" font-size="15">AI integrations &amp; scalable full-stack architecture</text>
+    </g>
+
+    <g class="line-6">
+      <text x="36" y="246" fill="#9E866E" font-family="Consolas, Monaco, monospace" font-size="14">mindset</text>
+      <text x="148" y="246" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="14">:</text>
+      <text x="168" y="246" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="14" font-weight="700">build → learn → refine → ship</text>
+    </g>
+
+    <!-- Terminal prompt line -->
+    <text x="36" y="292" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="14" font-weight="700">$</text>
+    <rect class="cursor" x="54" y="279" width="9" height="16" rx="2" fill="#FF8A00"/>
+    <text x="72" y="292" fill="#8C745D" font-family="Consolas, Monaco, monospace" font-size="13">turning ideas into practical, user-focused software...</text>
+
+    <!-- Vertical Panel Divider -->
+    <line x1="744" y1="68" x2="744" y2="306" stroke="#B77A35" stroke-opacity="0.28" stroke-dasharray="4 4"/>
+
+    <!-- Right Panel: Active Engineering Engine -->
+    <text x="776" y="84" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="13" letter-spacing="1.2">// ACTIVE_ENGINE</text>
+    <text x="776" y="108" fill="#B8A28A" font-family="Arial, Helvetica, sans-serif" font-size="13">Core focus &amp; momentum tracker</text>
+
+    <!-- Animated Orbital Core Emblem -->
+    <g transform="translate(1122 96)">
+      <circle class="ring-outer" r="28" stroke="#FF8A00" stroke-width="1.5" stroke-dasharray="8 6" stroke-opacity="0.85"/>
+      <circle class="ring-inner" r="18" stroke="#FFB000" stroke-width="1.5" stroke-dasharray="5 5" stroke-opacity="0.85"/>
+      <circle class="status-dot" r="5" fill="#FF8A00"/>
+    </g>
+
+    <!-- Focus Track 1 -->
+    <text x="776" y="156" fill="#FFF7ED" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="0.6">PYTHON &amp; CS LOGIC</text>
+    <text x="1156" y="156" text-anchor="end" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="11">CORE</text>
+    <rect x="776" y="167" width="380" height="8" rx="4" fill="#23180E"/>
+    <rect class="bar-a" x="776" y="167" width="315" height="8" rx="4" fill="url(#accentBar)"/>
+
+    <!-- Focus Track 2 -->
+    <text x="776" y="212" fill="#FFF7ED" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="0.6">WEB &amp; UI ENGINEERING</text>
+    <text x="1156" y="212" text-anchor="end" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="11">BUILDING</text>
+    <rect x="776" y="223" width="380" height="8" rx="4" fill="#23180E"/>
+    <rect class="bar-b" x="776" y="223" width="262" height="8" rx="4" fill="url(#accentBar)"/>
+
+    <!-- Focus Track 3 -->
+    <text x="776" y="268" fill="#FFF7ED" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="0.6">AI + FULL-STACK APPS</text>
+    <text x="1156" y="268" text-anchor="end" fill="#E6C7A1" font-family="Consolas, Monaco, monospace" font-size="11">EXPLORING</text>
+    <rect x="776" y="279" width="380" height="8" rx="4" fill="#23180E"/>
+    <rect class="bar-c" x="776" y="279" width="205" height="8" rx="4" fill="url(#accentBar)"/>
+  </g>
+
+  <!-- Outer Crisp Frame -->
+  <rect x="1" y="1" width="1198" height="328" rx="19" stroke="#B77A35" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>
