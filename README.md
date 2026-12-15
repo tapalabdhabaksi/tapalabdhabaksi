@@ -15,8 +15,7 @@
   <a href="#stack"><img src="https://img.shields.io/badge/02_STACK-0A0A0A?style=flat-square&logoColor=FF8A00" alt="Jump to Tech Arsenal" /></a>
   <a href="#builds"><img src="https://img.shields.io/badge/03_BUILDS-0A0A0A?style=flat-square&logoColor=FF8A00" alt="Jump to Featured Builds" /></a>
   <a href="#signals"><img src="https://img.shields.io/badge/04_SIGNALS-0A0A0A?style=flat-square&logoColor=FF8A00" alt="Jump to Build Signals" /></a>
-  <a href="#roadmap"><img src="https://img.shields.io/badge/05_ROADMAP-0A0A0A?style=flat-square&logoColor=FF8A00" alt="Jump to Roadmap" /></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/06_CONNECT-FF8A00?style=flat-square&logoColor=0A0A0A" alt="Jump to Connect" /></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/05_CONNECT-FF8A00?style=flat-square&logoColor=0A0A0A" alt="Jump to Connect" /></a>
 </p>
 
 <p align="center">
@@ -58,8 +57,8 @@
   </p>
   <p align="center">
     <a href="#builds"><img src="https://img.shields.io/badge/Featured_Builds-0A0A0A?style=for-the-badge&logo=github&logoColor=FF8A00" alt="Featured Builds" /></a>
-    <a href="#stack"><img src="https://img.shields.io/badge/Tech_Arsenal-0A0A0A?style=for-the-badge&logo=code&logoColor=FFB000" alt="Tech Arsenal" /></a>
-    <a href="#roadmap"><img src="https://img.shields.io/badge/Active_Roadmap-FF8A00?style=for-the-badge&logo=rocket&logoColor=0A0A0A" alt="Active Roadmap" /></a>
+    <a href="#stack"><img src="https://img.shields.io/badge/Tech_Arsenal-0A0A0A?style=for-the-badge&logoColor=FFB000" alt="Tech Arsenal" /></a>
+    <a href="#signals"><img src="https://img.shields.io/badge/Build_Signals-FF8A00?style=for-the-badge&logoColor=0A0A0A" alt="Build Signals" /></a>
   </p>
 </details>
 
@@ -141,8 +140,8 @@
     <img src="./assets/stack-horizon.svg" alt="Next Horizon — AI Integration and Full-Stack Architecture" width="100%" />
   </p>
   <p align="center">
-    <a href="#roadmap"><img src="https://img.shields.io/badge/Track_on_Roadmap-FF8A00?style=for-the-badge&logoColor=0A0A0A" alt="Track on Roadmap" /></a>
-    <a href="#builds"><img src="https://img.shields.io/badge/Explore_Current_Builds-0A0A0A?style=for-the-badge&logo=github&logoColor=FFB000" alt="Explore Current Builds" /></a>
+    <a href="#builds"><img src="https://img.shields.io/badge/Explore_Current_Builds-FF8A00?style=for-the-badge&logo=github&logoColor=0A0A0A" alt="Explore Current Builds" /></a>
+    <a href="#connect"><img src="https://img.shields.io/badge/Collaborate_With_Me-0A0A0A?style=for-the-badge&logoColor=FFB000" alt="Collaborate With Me" /></a>
   </p>
 </details>
 
@@ -171,7 +170,7 @@
 </details>
 
 <p align="center">
-  <a href="#roadmap"><img src="./assets/build-next-objective.svg" alt="Next Objective — Ship an AI-powered full-stack application" width="100%" /></a>
+  <a href="#connect"><img src="./assets/build-next-objective.svg" alt="Next Objective — Ship an AI-powered full-stack application" width="100%" /></a>
 </p>
 
 ---
@@ -207,26 +206,9 @@
 
 ---
 
-<a id="roadmap"></a>
-
-## `05 / roadmap`
-
-<details open>
-  <summary><b>🚀 Active milestones</b> <sub>— click to toggle</sub></summary>
-  <br />
-
-  - [x] Build core Python projects covering OOP, data structures, and algorithms
-  - [x] Launch interactive GitHub Developer Command Center with automated workflows
-  - [ ] Build interactive JavaScript & responsive web UI projects
-  - [ ] Ship an AI-powered full-stack web application with a live deployment
-
-</details>
-
----
-
 <a id="connect"></a>
 
-## `06 / connect`
+## `05 / connect`
 
 <p align="center">
   <a href="https://github.com/tapalabdhabaksi"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-FF8A00?style=for-the-badge&logo=github&logoColor=0A0A0A" alt="Follow Tapalabdha on GitHub" /></a>
