@@ -1,0 +1,65 @@
+<svg width="1200" height="150" viewBox="0 0 1200 150" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Next Horizon — AI Integration and Full-Stack Architecture</title>
+  <desc id="desc">Animated architecture diagram connecting Web Frontend, Python Backend, and LLM AI Layer.</desc>
+  <style>
+    @keyframes dataStream {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes aiGlow {
+      0%, 100% { stroke-opacity: 0.5; }
+      50% { stroke-opacity: 1; }
+    }
+    @keyframes orbSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .stream { stroke-dasharray: 6 6; animation: dataStream 1.1s linear infinite; }
+    .ai-box { animation: aiGlow 2.6s ease-in-out infinite; }
+    .orb { transform-box: fill-box; transform-origin: center; animation: orbSpin 14s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .stream, .ai-box, .orb { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="hBg" x1="0" y1="0" x2="1168" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0907"/>
+      <stop offset="0.6" stop-color="#150E07"/>
+      <stop offset="1" stop-color="#211206"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="14" width="1168" height="122" rx="16" fill="url(#hBg)" stroke="#FF8A00" stroke-opacity="0.5"/>
+  <text x="40" y="42" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="1.4">// NEXT_HORIZON_ARCHITECTURE : FULL-STACK + AI</text>
+
+  <!-- Layer 1 -->
+  <g transform="translate(40 58)">
+    <rect width="268" height="58" rx="10" fill="#120C07" stroke="#B77A35" stroke-opacity="0.55"/>
+    <text x="18" y="25" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Interactive Web UI</text>
+    <text x="18" y="44" fill="#B8A28A" font-family="Consolas, Monaco, monospace" font-size="11">Clean, responsive frontend</text>
+  </g>
+
+  <path class="stream" d="M308 87H364" stroke="#FF8A00" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M358 81L366 87L358 93" stroke="#FFB000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Layer 2 -->
+  <g transform="translate(366 58)">
+    <rect width="268" height="58" rx="10" fill="#120C07" stroke="#B77A35" stroke-opacity="0.55"/>
+    <text x="18" y="25" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Python Backend &amp; APIs</text>
+    <text x="18" y="44" fill="#B8A28A" font-family="Consolas, Monaco, monospace" font-size="11">Data logic &amp; orchestration</text>
+  </g>
+
+  <path class="stream" d="M634 87H690" stroke="#FFB000" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M684 81L692 87L684 93" stroke="#FF8A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Layer 3: AI Core -->
+  <g transform="translate(692 58)">
+    <rect class="ai-box" width="464" height="58" rx="10" fill="#1D1106" stroke="#FF8A00" stroke-width="1.5"/>
+    <g transform="translate(34 29)">
+      <circle class="orb" r="14" stroke="#FFB000" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <circle r="4.5" fill="#FF8A00"/>
+    </g>
+    <text x="64" y="25" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700">LLM &amp; AI Integration Layer</text>
+    <text x="64" y="44" fill="#EBD8C3" font-family="Consolas, Monaco, monospace" font-size="11">Turning ideas into intelligent, deployed web products</text>
+  </g>
+</svg>

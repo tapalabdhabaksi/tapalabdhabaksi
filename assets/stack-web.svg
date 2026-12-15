@@ -1,0 +1,54 @@
+<svg width="1200" height="154" viewBox="0 0 1200 154" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Web Interface Foundations — HTML5 and CSS3</title>
+  <desc id="desc">Animated UI blueprint showcasing semantic HTML5 and responsive CSS3 craft.</desc>
+  <style>
+    @keyframes uiPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes shimmerBar {
+      0%, 100% { width: 112px; }
+      50% { width: 158px; }
+    }
+    .blk-1 { animation: uiPulse 2.6s ease-in-out 0s infinite; }
+    .blk-2 { animation: uiPulse 2.6s ease-in-out 0.8s infinite; }
+    .blk-3 { animation: uiPulse 2.6s ease-in-out 1.6s infinite; }
+    .hero-line { animation: shimmerBar 3.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .blk-1, .blk-2, .blk-3, .hero-line { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="webBg" x1="0" y1="0" x2="1168" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0907"/>
+      <stop offset="0.65" stop-color="#140E08"/>
+      <stop offset="1" stop-color="#1E1106"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="14" width="1168" height="126" rx="16" fill="url(#webBg)" stroke="#B77A35" stroke-opacity="0.5"/>
+
+  <!-- Left Copy -->
+  <text x="42" y="44" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="1.4">// INTERFACE_BLUEPRINT : HTML5 + CSS3</text>
+  <text x="42" y="76" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">Semantic structure meets intentional visual craft.</text>
+  <text x="42" y="102" fill="#C9B49D" font-family="Arial, Helvetica, sans-serif" font-size="14">Building clean, accessible, responsive layouts so every useful product feels great to use.</text>
+
+  <!-- Right Animated Mini Browser Wireframe -->
+  <g transform="translate(888 28)">
+    <rect width="268" height="98" rx="10" fill="#0B0806" stroke="#FF8A00" stroke-opacity="0.55"/>
+    <line x1="0" y1="20" x2="268" y2="20" stroke="#B77A35" stroke-opacity="0.35"/>
+    <circle cx="13" cy="10" r="3" fill="#FF7A00"/>
+    <circle cx="24" cy="10" r="3" fill="#FFB000"/>
+    <circle cx="35" cy="10" r="3" fill="#5A3E24"/>
+    <text x="256" y="13" text-anchor="end" fill="#9E866E" font-family="Consolas, Monaco, monospace" font-size="9">responsive.css</text>
+
+    <!-- Animated Hero Wireframe -->
+    <rect class="hero-line" x="14" y="30" width="112" height="7" rx="3.5" fill="#FF8A00"/>
+    <rect x="14" y="43" width="184" height="5" rx="2.5" fill="#3B2A1A"/>
+
+    <!-- Animated 3-Column Grid Wireframe -->
+    <rect class="blk-1" x="14" y="56" width="74" height="30" rx="5" fill="#1C1208" stroke="#FF8A00" stroke-opacity="0.65"/>
+    <rect class="blk-2" x="97" y="56" width="74" height="30" rx="5" fill="#1C1208" stroke="#FFB000" stroke-opacity="0.65"/>
+    <rect class="blk-3" x="180" y="56" width="74" height="30" rx="5" fill="#1C1208" stroke="#FF8A00" stroke-opacity="0.65"/>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg width="1200" height="150" viewBox="0 0 1200 150" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Shipping Workflow — VS Code, Git, GitHub Actions</title>
+  <desc id="desc">Animated developer shipping pipeline from VS Code to Git, GitHub Actions, and Live Shipping.</desc>
+  <style>
+    @keyframes pipeFlow {
+      from { stroke-dashoffset: 28; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes nodeGlow {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.84); }
+    }
+    .pipe { stroke-dasharray: 7 7; animation: pipeFlow 1.2s linear infinite; }
+    .n1 { transform-box: fill-box; transform-origin: center; animation: nodeGlow 2.4s ease-in-out 0s infinite; }
+    .n2 { transform-box: fill-box; transform-origin: center; animation: nodeGlow 2.4s ease-in-out 0.6s infinite; }
+    .n3 { transform-box: fill-box; transform-origin: center; animation: nodeGlow 2.4s ease-in-out 1.2s infinite; }
+    .n4 { transform-box: fill-box; transform-origin: center; animation: nodeGlow 2.4s ease-in-out 1.8s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pipe, .n1, .n2, .n3, .n4 { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="wfBg" x1="0" y1="0" x2="1168" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0907"/>
+      <stop offset="1" stop-color="#171008"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="14" width="1168" height="122" rx="16" fill="url(#wfBg)" stroke="#B77A35" stroke-opacity="0.5"/>
+  <text x="40" y="42" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="1.4">// SHIPPING_PIPELINE : CODE → COMMIT → AUTOMATE → LIVE</text>
+
+  <!-- Flowing Pipeline Line -->
+  <line class="pipe" x1="120" y1="88" x2="1080" y2="88" stroke="#FF8A00" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Node 1: VS Code -->
+  <g transform="translate(56 64)">
+    <rect width="210" height="48" rx="10" fill="#120C07" stroke="#B77A35" stroke-opacity="0.6"/>
+    <circle class="n1" cx="22" cy="24" r="5" fill="#FF8A00"/>
+    <text x="38" y="21" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">VS Code</text>
+    <text x="38" y="38" fill="#B8A28A" font-family="Consolas, Monaco, monospace" font-size="10.5">Focused Editor</text>
+  </g>
+
+  <!-- Node 2: Git -->
+  <g transform="translate(340 64)">
+    <rect width="210" height="48" rx="10" fill="#120C07" stroke="#B77A35" stroke-opacity="0.6"/>
+    <circle class="n2" cx="22" cy="24" r="5" fill="#FFB000"/>
+    <text x="38" y="21" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Git Version Control</text>
+    <text x="38" y="38" fill="#B8A28A" font-family="Consolas, Monaco, monospace" font-size="10.5">Clean Commits</text>
+  </g>
+
+  <!-- Node 3: GitHub Actions -->
+  <g transform="translate(624 64)">
+    <rect width="222" height="48" rx="10" fill="#120C07" stroke="#B77A35" stroke-opacity="0.6"/>
+    <circle class="n3" cx="22" cy="24" r="5" fill="#FF8A00"/>
+    <text x="38" y="21" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">GitHub Actions</text>
+    <text x="38" y="38" fill="#B8A28A" font-family="Consolas, Monaco, monospace" font-size="10.5">Daily CI Workflows</text>
+  </g>
+
+  <!-- Node 4: Shipped -->
+  <g transform="translate(920 64)">
+    <rect width="224" height="48" rx="10" fill="#1C1106" stroke="#FF8A00" stroke-width="1.4"/>
+    <circle class="n4" cx="22" cy="24" r="5" fill="#FFB000"/>
+    <text x="38" y="21" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Open-Source Ship</text>
+    <text x="38" y="38" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="10.5">Shareable Software</text>
+  </g>
+</svg>

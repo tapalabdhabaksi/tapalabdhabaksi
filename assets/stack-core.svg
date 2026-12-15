@@ -1,0 +1,62 @@
+<svg width="1200" height="162" viewBox="0 0 1200 162" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Core Builder Stack — Python and JavaScript</title>
+  <desc id="desc">Animated dual-card panel highlighting Python and JavaScript capabilities.</desc>
+  <style>
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.42; transform: scale(0.8); }
+    }
+    @keyframes flowBridge {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    .dot-a { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.3s ease-in-out 0s infinite; }
+    .dot-b { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.3s ease-in-out 1.15s infinite; }
+    .bridge { stroke-dasharray: 6 6; animation: flowBridge 1.2s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .dot-a, .dot-b, .bridge { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="560" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0907"/>
+      <stop offset="1" stop-color="#171008"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Python Card -->
+  <g transform="translate(16 16)">
+    <rect width="554" height="130" rx="14" fill="url(#bg)" stroke="#FF8A00" stroke-opacity="0.58"/>
+    <circle class="dot-a" cx="24" cy="26" r="4.5" fill="#FF8A00"/>
+    <text x="38" y="30" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="1.2">PYTHON // PRIMARY ENGINE</text>
+    <text x="22" y="62" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Logic, OOP &amp; Intelligent Workflows</text>
+    <text x="22" y="86" fill="#C9B49D" font-family="Arial, Helvetica, sans-serif" font-size="13.5">Strengthening CS fundamentals and building practical utilities &amp; automations.</text>
+    <!-- Tags -->
+    <rect x="22" y="99" width="84" height="20" rx="6" fill="#1C1208" stroke="#B77A35" stroke-opacity="0.55"/>
+    <text x="64" y="113" text-anchor="middle" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="10.5">5 BUILDS</text>
+    <rect x="114" y="99" width="112" height="20" rx="6" fill="#1C1208" stroke="#B77A35" stroke-opacity="0.55"/>
+    <text x="170" y="113" text-anchor="middle" fill="#EBD8C3" font-family="Consolas, Monaco, monospace" font-size="10.5">OOP &amp; DSA</text>
+    <rect x="234" y="99" width="110" height="20" rx="6" fill="#1C1208" stroke="#B77A35" stroke-opacity="0.55"/>
+    <text x="289" y="113" text-anchor="middle" fill="#EBD8C3" font-family="Consolas, Monaco, monospace" font-size="10.5">AI-READY</text>
+  </g>
+
+  <!-- Animated Center Bridge -->
+  <line class="bridge" x1="570" y1="81" x2="630" y2="81" stroke="#FF8A00" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="600" cy="81" r="6" fill="#120C07" stroke="#FFB000" stroke-width="2"/>
+
+  <!-- JavaScript Card -->
+  <g transform="translate(630 16)">
+    <rect width="554" height="130" rx="14" fill="url(#bg)" stroke="#B77A35" stroke-opacity="0.52"/>
+    <circle class="dot-b" cx="24" cy="26" r="4.5" fill="#FFB000"/>
+    <text x="38" y="30" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="1.2">JAVASCRIPT // INTERACTIVE WEB</text>
+    <text x="22" y="62" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Dynamic Frontend &amp; Web Primitives</text>
+    <text x="22" y="86" fill="#C9B49D" font-family="Arial, Helvetica, sans-serif" font-size="13.5">Creating responsive browser interactions and modern full-stack web logic.</text>
+    <!-- Tags -->
+    <rect x="22" y="99" width="88" height="20" rx="6" fill="#1C1208" stroke="#B77A35" stroke-opacity="0.55"/>
+    <text x="66" y="113" text-anchor="middle" fill="#FFB000" font-family="Consolas, Monaco, monospace" font-size="10.5">DOM &amp; UI</text>
+    <rect x="118" y="99" width="112" height="20" rx="6" fill="#1C1208" stroke="#B77A35" stroke-opacity="0.55"/>
+    <text x="174" y="113" text-anchor="middle" fill="#EBD8C3" font-family="Consolas, Monaco, monospace" font-size="10.5">MODERN ES</text>
+    <rect x="238" y="99" width="112" height="20" rx="6" fill="#1C1208" stroke="#B77A35" stroke-opacity="0.55"/>
+    <text x="294" y="113" text-anchor="middle" fill="#EBD8C3" font-family="Consolas, Monaco, monospace" font-size="10.5">FULL-STACK</text>
+  </g>
+</svg>
