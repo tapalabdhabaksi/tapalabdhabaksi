@@ -1,0 +1,46 @@
+<svg width="1200" height="72" viewBox="0 0 1200 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Live Contribution Stream Telemetry Header</title>
+  <desc id="desc">Animated telemetry header bar for the live GitHub contribution stream.</desc>
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+    @keyframes eq1 { 0%, 100% { height: 8px; y: 38px; } 50% { height: 22px; y: 24px; } }
+    @keyframes eq2 { 0%, 100% { height: 18px; y: 28px; } 50% { height: 8px; y: 38px; } }
+    @keyframes eq3 { 0%, 100% { height: 12px; y: 34px; } 50% { height: 24px; y: 22px; } }
+    @keyframes eq4 { 0%, 100% { height: 20px; y: 26px; } 50% { height: 10px; y: 36px; } }
+    .led { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+    .b1 { animation: eq1 1.4s ease-in-out infinite; }
+    .b2 { animation: eq2 1.1s ease-in-out infinite; }
+    .b3 { animation: eq3 1.6s ease-in-out infinite; }
+    .b4 { animation: eq4 1.25s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .led, .b1, .b2, .b3, .b4 { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sBg" x1="0" y1="0" x2="1200" y2="72" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A0806"/>
+      <stop offset="0.55" stop-color="#140E08"/>
+      <stop offset="1" stop-color="#1D1106"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="70" rx="14" fill="url(#sBg)" stroke="#B77A35" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <!-- Left Live Indicator -->
+  <circle class="led" cx="30" cy="36" r="5" fill="#FF8A00"/>
+  <text x="48" y="32" fill="#FF8A00" font-family="Consolas, Monaco, monospace" font-size="13" font-weight="700" letter-spacing="1.4">// LIVE_CONTRIBUTION_STREAM</text>
+  <text x="48" y="51" fill="#B8A28A" font-family="Arial, Helvetica, sans-serif" font-size="12.5">Animated public commit grid · Click the snake below to inspect full GitHub activity</text>
+
+  <!-- Right Sync Pill & Equalizer -->
+  <rect x="938" y="21" width="184" height="30" rx="15" fill="#181008" stroke="#FF8A00" stroke-opacity="0.55"/>
+  <text x="1030" y="40" text-anchor="middle" fill="#F2C792" font-family="Consolas, Monaco, monospace" font-size="11" letter-spacing="0.8">SYNC · DAILY 00:00 UTC</text>
+
+  <!-- Animated Signal Bars -->
+  <rect class="b1" x="1138" y="38" width="5" height="8" rx="2.5" fill="#FF8A00"/>
+  <rect class="b2" x="1147" y="28" width="5" height="18" rx="2.5" fill="#FFB000"/>
+  <rect class="b3" x="1156" y="34" width="5" height="12" rx="2.5" fill="#FF8A00"/>
+  <rect class="b4" x="1165" y="26" width="5" height="20" rx="2.5" fill="#FFB000"/>
+</svg>

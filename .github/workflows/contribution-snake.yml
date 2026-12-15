@@ -22,8 +22,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#FF8A00
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FF8A00
+            dist/github-contribution-grid-snake.svg?color_snake=#FF8A00&color_dots=#F3ECE4,#FFD8A8,#FFB057,#FF8A00,#C95D00
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FF8A00&color_dots=#18120B,#4D2908,#8F4C08,#D47200,#FFB000
 
       - name: Publish generated SVGs
         uses: crazy-max/ghaction-github-pages@v3.1.0

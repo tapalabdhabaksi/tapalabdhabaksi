@@ -195,14 +195,32 @@
 ### `live_contribution_stream`
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tapalabdhabaksi/tapalabdhabaksi/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tapalabdhabaksi/tapalabdhabaksi/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated contribution activity" src="https://raw.githubusercontent.com/tapalabdhabaksi/tapalabdhabaksi/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
+  <img src="./assets/contribution-stream-hud.svg" alt="Live Contribution Stream — Daily Auto-Sync" width="100%" />
 </p>
 
-<p align="center"><sub>Updated automatically every day via GitHub Actions from my public contribution activity.</sub></p>
+<p align="center">
+  <a href="https://github.com/tapalabdhabaksi">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tapalabdhabaksi/tapalabdhabaksi/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tapalabdhabaksi/tapalabdhabaksi/output/github-contribution-grid-snake.svg" />
+      <img alt="Animated contribution activity — click to view GitHub overview" src="https://raw.githubusercontent.com/tapalabdhabaksi/tapalabdhabaksi/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/tapalabdhabaksi?tab=overview"><img src="https://img.shields.io/badge/View_Full_Activity-FF8A00?style=for-the-badge&logo=github&logoColor=0A0A0A" alt="View Full Activity" /></a>
+  <a href="https://github.com/tapalabdhabaksi/tapalabdhabaksi/actions"><img src="https://img.shields.io/badge/Live_Workflow_Runs-0A0A0A?style=for-the-badge&logo=githubactions&logoColor=FFB000" alt="Live Workflow Runs" /></a>
+  <a href="https://github.com/tapalabdhabaksi/tapalabdhabaksi/blob/main/.github/workflows/contribution-snake.yml"><img src="https://img.shields.io/badge/Inspect_YAML_Source-0A0A0A?style=for-the-badge&logo=yaml&logoColor=FF8A00" alt="Inspect YAML Source" /></a>
+</p>
+
+<details>
+  <summary><b>⚙️ How this automated stream works</b> <sub>— click to inspect CI/CD pipeline</sub></summary>
+  <br />
+  <p align="center">
+    <img src="./assets/stream-pipeline.svg" alt="Automated GitHub Actions contribution snake pipeline" width="100%" />
+  </p>
+</details>
 
 ---
 
