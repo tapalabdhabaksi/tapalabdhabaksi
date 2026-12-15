@@ -152,38 +152,27 @@
 
 ## `03 / featured_builds`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🐍 Python Projects</h3>
-      <p>A hands-on collection of 5 structured Python builds covering OOP design, custom data structures, and algorithmic recursion.</p>
-      <p><code>Python</code> <code>OOP</code> <code>Data Structures</code> <code>Algorithms</code></p>
-      <a href="https://github.com/tapalabdhabaksi/Python_projects">Explore repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 Developer Command Center</h3>
-      <p>This interactive GitHub profile—featuring a custom animated SVG hero banner, dark/light adaptive visuals, and automated daily contribution workflows.</p>
-      <p><code>GitHub Actions</code> <code>SVG</code> <code>Personal Brand</code></p>
-      <a href="https://github.com/tapalabdhabaksi/tapalabdhabaksi">View source →</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/tapalabdhabaksi/Python_projects"><img src="./assets/build-python-projects.svg" alt="Python Projects — Click to explore repository" width="49%" /></a>&nbsp;<a href="https://github.com/tapalabdhabaksi/tapalabdhabaksi"><img src="./assets/build-command-center.svg" alt="Developer Command Center — Click to view source" width="49%" /></a>
+</p>
 
 <details open>
-  <summary><b>📂 Interactive Project Explorer — Inside <code>Python_projects</code> (5 builds)</b> <sub>— click any build to inspect code</sub></summary>
+  <summary><b>📂 Interactive Project Explorer — Inside <code>Python_projects</code> (5 builds)</b> <sub>— click any button to jump straight to source</sub></summary>
   <br />
 
-  | Build | Focus Area | Source |
-  | :--- | :--- | :--- |
-  | **Budget App** | Object-oriented ledger modeling & formatted spending chart | [Inspect code →](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20Budget%20App) |
-  | **Hash Table** | Custom hash map implementation & collision handling | [Inspect code →](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20Hash%20Table) |
-  | **Polygon Area Calculator** | Class inheritance, geometry math & visual shape rendering | [Inspect code →](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20Polygon%20Area%20Calculator) |
-  | **User Configuration Manager** | Structured key-value settings & dictionary CRUD operations | [Inspect code →](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20User%20Configuration%20Manage) |
-  | **Tower of Hanoi Algorithm** | Recursive problem decomposition & state transitions | [Inspect code →](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Implement%20the%20Tower%20of%20Hanoi%20Algorithm) |
+  | Build | Tag | Focus Area | Source |
+  | :--- | :---: | :--- | :---: |
+  | **Budget App** | ![OOP](https://img.shields.io/badge/OOP-1A1108?style=flat-square&logoColor=FF8A00) | Object-oriented ledger modeling & formatted spending chart | [![Inspect](https://img.shields.io/badge/Inspect_Code-FF8A00?style=flat-square&logo=python&logoColor=0A0A0A)](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20Budget%20App) |
+  | **Hash Table** | ![DSA](https://img.shields.io/badge/DSA-1A1108?style=flat-square&logoColor=FFB000) | Custom hash map implementation & collision handling | [![Inspect](https://img.shields.io/badge/Inspect_Code-FF8A00?style=flat-square&logo=python&logoColor=0A0A0A)](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20Hash%20Table) |
+  | **Polygon Area Calculator** | ![GEOMETRY](https://img.shields.io/badge/GEOMETRY-1A1108?style=flat-square&logoColor=FF8A00) | Class inheritance, geometry math & visual shape rendering | [![Inspect](https://img.shields.io/badge/Inspect_Code-FF8A00?style=flat-square&logo=python&logoColor=0A0A0A)](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20Polygon%20Area%20Calculator) |
+  | **User Configuration Manager** | ![CRUD](https://img.shields.io/badge/CRUD-1A1108?style=flat-square&logoColor=FFB000) | Structured key-value settings & dictionary CRUD operations | [![Inspect](https://img.shields.io/badge/Inspect_Code-FF8A00?style=flat-square&logo=python&logoColor=0A0A0A)](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Build%20a%20User%20Configuration%20Manage) |
+  | **Tower of Hanoi Algorithm** | ![RECURSION](https://img.shields.io/badge/RECURSION-1A1108?style=flat-square&logoColor=FF8A00) | Recursive problem decomposition & state transitions | [![Inspect](https://img.shields.io/badge/Inspect_Code-FF8A00?style=flat-square&logo=python&logoColor=0A0A0A)](https://github.com/tapalabdhabaksi/Python_projects/tree/main/Implement%20the%20Tower%20of%20Hanoi%20Algorithm) |
 
 </details>
 
-> **Next objective:** ship an AI-powered full-stack application with a live demo, clear documentation, and an intuitive user experience.
+<p align="center">
+  <a href="#roadmap"><img src="./assets/build-next-objective.svg" alt="Next Objective — Ship an AI-powered full-stack application" width="100%" /></a>
+</p>
 
 ---
 
